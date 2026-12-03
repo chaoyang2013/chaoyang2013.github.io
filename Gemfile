@@ -11,6 +11,8 @@ source "https://mirrors.ustc.edu.cn/rubygems/"
 # gem "jekyll" #"~> 4.4"   #change to the github-pages below
 gem "github-pages", "~> 232", group: :jekyll_plugins
 
+#gem "fiddle"
+#gem "faraday-retry"
 
 group :jekyll_plugins do
   gem "jekyll-sitemap"
