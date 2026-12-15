@@ -66,7 +66,7 @@ Intern, Department of Operations Support, **Boeing (China) Co., Ltd.**, Beijing,
 
 Ph.D. in Electrical and Computer Engineering, Dept. of Electrical and Computer Engineering, **The Hong Kong University of Science and Technology**, Hong Kong
 
- - Supervisor: [Prof. Ling Shi](https://eesling.home.ece.ust.hk/) (IEEE Fellow)
+ - Supervisor: [Prof. Ling Shi](https://eesling.home.ece.ust.hk/){: target="_blank" rel="noopener noreferrer"} (IEEE Fellow)
 
 </div>
 
@@ -78,7 +78,7 @@ Ph.D. in Electrical and Computer Engineering, Dept. of Electrical and Computer E
 
 Visiting student, Dept. of Electrical and Computer Engineering, **Carnegie Mellon University**, United States
 
- - Co-Supervisor: [Prof. Bruno Sinopoli](http://users.ece.cmu.edu/~brunos/)
+ - Co-Supervisor: [Prof. Bruno Sinopoli](http://users.ece.cmu.edu/~brunos/){: target="_blank" rel="noopener noreferrer"}
 
 </div>
 

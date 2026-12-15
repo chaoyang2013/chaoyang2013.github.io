@@ -3,8 +3,9 @@ Gemfile.lock
 
 /vendor/bundle/
 /.bundle/
-
+/vendor/
 
 /_site/
+/.sass-cache/
 /.jekyll-cache/
 /.jekyll-metadata
