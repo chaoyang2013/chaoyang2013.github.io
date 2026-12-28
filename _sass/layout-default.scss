@@ -20,13 +20,18 @@ $font-family-plain: Arial, serif, sans-serif;
 .nav {
   font-family: $font-family-acd;
   display: flex;
+  flex-wrap: wrap; // allow items wrapped
+
   justify-content: flex-start; /* 整体靠左 */
  // justify-content: space-between;
   align-items: center;
+
+  //height: 50px;
+  min-height: 50px;  // allow wrapping
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 2rem;
-  height: 50px;
+  padding: 0rem 2rem;
+  
 }
 
 
@@ -34,13 +39,16 @@ $font-family-plain: Arial, serif, sans-serif;
 .nav-brand {
   display: flex;
  // justify-content: flex-start; /* 整体靠左 */
-  align-items: center; /* 上下居中 */
+  align-items: center; 
   gap: 12px;  
+  flex-shrink: 0;   // title not get shrinked
+  
+  padding: 0.2rem 1.5rem 0.2rem 0rem; // To adjust
 
   .brand-logo {
     display: flex;
-    align-items: center; /* 上下居中 */
-    height: 30px; /* 根据实际情况调整  */ 
+    align-items: center; 
+    height: 30px; 
     width: auto;
   }
 
@@ -62,14 +70,18 @@ $font-family-plain: Arial, serif, sans-serif;
   } 
 }
 
-//网站内导航菜单
+
 .nav-menu {
   display: flex;
   margin-left: auto; 
+
+  flex-wrap: wrap;  // 
+  gap: 0.25rem;
+  padding: 0.2rem 0.2rem
 }
 
 .nav-link {
-  color: #ffffff !important;                    // 白色字体
+  color: #ffffff !important;                  
   text-decoration: none !important;             // 去掉下划线
   font-weight: 500;
   font-size: 1.1rem;           // 稍大字号
@@ -92,6 +104,14 @@ $font-family-plain: Arial, serif, sans-serif;
     font-weight: 600;
   }
 
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    width: 100%;
+    margin-left: 0;
+    justify-content: flex-start;
+  }
 }
 
 //当前页面的菜单标签
